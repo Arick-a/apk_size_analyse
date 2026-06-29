@@ -1,0 +1,11 @@
+{
+  "max_apk_bytes": 125829120,
+  "max_total_increase_bytes": 2097152,
+  "max_group_increase_bytes": {
+    "dex": 1048576,
+    "lib": 1048576,
+    "res": 1048576,
+    "assets": 1048576,
+    "flutter_assets": 1048576
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "sdks": [
+    {
+      "name": "Example SDK",
+      "patterns": ["lib/*/libexample.so"],
+      "first_install": "evaluate",
+      "on_demand": "candidate",
+      "roles": ["all"],
+      "role_split": "evaluate",
+      "channel_split": "evaluate"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "rules": [
+    {
+      "pattern": "lib/*/libflutter.so",
+      "owner": "Flutter engine",
+      "confidence": "high"
+    },
+    {
+      "pattern": "lib/*/libapp.so",
+      "owner": "Flutter application",
+      "confidence": "high"
+    }
+  ]
+}
